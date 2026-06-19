@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "sarvam": {
+      "command": "uvx",
+      "args": ["sarvam-mcp"],
+      "env": {
+        "SARVAM_API_KEY": "sk_0e57iu4t_babo9oTPEz0ywLb4T9p66aVL"
+      }
+    }
+  }
+}

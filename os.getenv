@@ -1,0 +1,6 @@
+import os
+api_key=os.gotenv("SARVAM_API_KEY")
+headers={
+    "Authorization":f"Bearer {sk_0e57iu4t_babo9oTPEz0ywLb4T9p66aVL}",
+    "Content-Type":"application/json"
+}
